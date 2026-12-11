@@ -13,7 +13,11 @@ const { DatabaseSync } = require('node:sqlite');
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT || 3000);
 const HOST = '0.0.0.0';
-const ADMIN_TOKEN = process.env.ADMIN_TOKEN || 'change-this-demo-token';
+const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
+
+if (process.env.NODE_ENV === 'production' && !ADMIN_TOKEN) {
+  throw new Error('ADMIN_TOKEN must be configured in production.');
+}
 
 const DB_DIR = path.join(ROOT, 'data');
 fs.mkdirSync(DB_DIR, { recursive: true });
