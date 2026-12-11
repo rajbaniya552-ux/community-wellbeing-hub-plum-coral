@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility | Community Wellbeing Hub</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="topbar"><div class="container topbar-inner"><span>Wellbeing starts with connection.</span><a href="contact.html">Need support? Get in touch</a></div></div>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span>Community <b>Wellbeing Hub</b><small>Connected communities</small></span></a><button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span><span></span></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Our services</a><a href="events.html">Events</a><a href="stories.html">Community stories</a><a href="contact.html">Contact</a><a class="nav-cta" href="booking.html">Book an event</a></nav></div></header>
+<main id="main"><section class="page-hero"><div class="container"><span class="eyebrow">Inclusive by design</span><h1>Website <em>accessibility.</em></h1><p>We aim to make the Community Wellbeing Hub easier to use for people with different needs, devices and ways of accessing information.</p></div></section>
+<section class="container accessibility-content">
+<h2>Colour and contrast</h2><p>Colour is not used as the only way to communicate meaning. Text labels accompany visual indicators, and the design uses dark text on light backgrounds for readability. If you have colour-vision deficiency, you should still be able to understand the navigation, forms and information from their labels and wording.</p>
+<h2>Screen readers and visual impairment</h2><p>Pages use meaningful headings, labelled navigation, semantic page regions and form labels. Decorative symbols are hidden from assistive technology where appropriate. Form submission messages use a status region so screen-reader users can be informed when a response is received.</p>
+<h2>Keyboard access</h2><p>Use Tab and Shift+Tab to move between links and controls, Enter to follow links or activate buttons, and Escape to close the mobile navigation. A visible focus outline helps show which control is selected. A skip link lets keyboard users move directly to the main content.</p>
+<h2>Responsive layout and Flexbox</h2><p>The site uses CSS Grid for larger content layouts and Flexbox for navigation, button groups and flexible rows. Flexbox helps items wrap on smaller screens instead of forcing a fixed-width layout.</p>
+<pre class="code-example"><code>.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}</code></pre>
+<div class="accessibility-callout"><strong>Prototype limitation:</strong> this page describes accessibility features intended in the prototype. Actual accessibility must be checked with keyboard testing, a screen reader, colour-contrast tools and user feedback. No claim of full WCAG conformance is made.</div>
+<h2>Feedback</h2><p>If you experience a barrier while using the prototype, please <a class="text-link" href="contact.html">contact the Hub team</a> and describe the page and issue.</p>
+</section></main>
+<footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Community Wellbeing Hub · Prototype website</span><a href="index.html">Return to home</a></div></footer>
+<script src="assets/js/main.js"></script>
+</body></html>
